@@ -1,0 +1,808 @@
+problemName, vehicleFileID, cutoffTime, problemTypeString, numUAVs, numTrucks, requireTruckAtDepot, requireDriver, Etype, ITER 
+20170606T123441157583, 101, 5.000000, mFSTSP Heuristic, 2, -1, True, True, 1, 1 
+
+Objective Function Value: 8411.175333 
+
+Assignments: 
+vehicleID, vehicleType, activityType, startTime, startNode, endTime, endNode, Description, Status 
+1, Truck, Truck is stationary with no UAVs on board, -0.000000, 0, 60.000000, 0, Launching UAV 2, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 60.000000, 0, 120.000000, 0, Launching UAV 3, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 120.000000, 0, 427.152861, 20, Travel from node 0 to node 20, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 427.152861, 20, 457.152861, 20, Dropping off package to Customer 20, Making Delivery 
+1, Truck, Truck is stationary with no UAVs on board, 457.152861, 20, 487.152861, 20, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 487.152861, 20, 547.152861, 20, Launching UAV 2, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 547.152861, 20, 628.679183, 42, Travel from node 20 to node 42, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 628.679183, 42, 658.679183, 42, Dropping off package to Customer 42, Making Delivery 
+1, Truck, Truck travels with no UAVs on board, 658.679183, 42, 728.210197, 33, Travel from node 42 to node 33, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 728.210197, 33, 758.210197, 33, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 758.210197, 33, 788.210197, 33, Dropping off package to Customer 33, Making Delivery 
+1, Truck, Truck is stationary with no UAVs on board, 788.210197, 33, 848.210197, 33, Launching UAV 3, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 848.210197, 33, 878.210197, 33, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 878.210197, 33, 938.210197, 33, Launching UAV 2, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 938.210197, 33, 1142.324502, 3, Travel from node 33 to node 3, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 1142.324502, 3, 1172.324502, 3, Dropping off package to Customer 3, Making Delivery 
+1, Truck, Truck travels with no UAVs on board, 1172.324502, 3, 1289.757734, 17, Travel from node 3 to node 17, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 1289.757734, 17, 1319.757734, 17, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 1319.757734, 17, 1379.757734, 17, Launching UAV 2, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 1379.757734, 17, 1409.757734, 17, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 1409.757734, 17, 1469.757734, 17, Launching UAV 3, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 1469.757734, 17, 1499.757734, 17, Dropping off package to Customer 17, Making Delivery 
+1, Truck, Truck travels with no UAVs on board, 1499.757734, 17, 2046.324406, 32, Travel from node 17 to node 32, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 2046.324406, 32, 2076.324406, 32, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 2076.324406, 32, 2136.324406, 32, Launching UAV 2, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 2136.324406, 32, 2166.324406, 32, Dropping off package to Customer 32, Making Delivery 
+1, Truck, Truck is stationary with no UAVs on board, 2166.324406, 32, 2196.324406, 32, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 2196.324406, 32, 2256.324406, 32, Launching UAV 3, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 2256.324406, 32, 2876.998735, 37, Travel from node 32 to node 37, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 2876.998735, 37, 2906.998735, 37, Dropping off package to Customer 37, Making Delivery 
+1, Truck, Truck is stationary with no UAVs on board, 2906.998735, 37, 2936.998735, 37, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 2936.998735, 37, 2996.998735, 37, Launching UAV 3, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 2996.998735, 37, 2999.825867, 37, Idle for   3 seconds, Idle 
+1, Truck, Truck is stationary with no UAVs on board, 2999.825867, 37, 3029.825867, 37, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 3029.825867, 37, 3089.825867, 37, Launching UAV 2, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 3089.825867, 37, 3342.095213, 23, Travel from node 37 to node 23, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 3342.095213, 23, 3372.095213, 23, Dropping off package to Customer 23, Making Delivery 
+1, Truck, Truck is stationary with no UAVs on board, 3372.095213, 23, 3402.095213, 23, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 3402.095213, 23, 3432.095213, 23, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck travels with UAV(s) on board, 3432.095213, 23, 3518.138000, 15, Travel from node 23 to node 15, Traveling 
+1, Truck, Truck is stationary with UAV(s) on board, 3518.138000, 15, 3578.138000, 15, Launching UAV 2, UAV Launch 
+1, Truck, Truck is stationary with UAV(s) on board, 3578.138000, 15, 3608.138000, 15, Dropping off package to Customer 15, Making Delivery 
+1, Truck, Truck is stationary with UAV(s) on board, 3608.138000, 15, 3668.138000, 15, Launching UAV 3, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 3668.138000, 15, 4043.308340, 49, Travel from node 15 to node 49, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 4043.308340, 49, 4073.308340, 49, Dropping off package to Customer 49, Making Delivery 
+1, Truck, Truck is stationary with no UAVs on board, 4073.308340, 49, 4103.308340, 49, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 4103.308340, 49, 4163.308340, 49, Launching UAV 2, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 4163.308340, 49, 4193.308340, 49, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 4193.308340, 49, 4253.308340, 49, Launching UAV 3, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 4253.308340, 49, 4447.475747, 38, Travel from node 49 to node 38, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 4447.475747, 38, 4477.475747, 38, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 4477.475747, 38, 4537.475747, 38, Launching UAV 2, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 4537.475747, 38, 4567.475747, 38, Dropping off package to Customer 38, Making Delivery 
+1, Truck, Truck is stationary with no UAVs on board, 4567.475747, 38, 4597.475747, 38, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 4597.475747, 38, 4657.475747, 38, Launching UAV 3, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 4657.475747, 38, 4787.168168, 39, Travel from node 38 to node 39, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 4787.168168, 39, 4817.168168, 39, Dropping off package to Customer 39, Making Delivery 
+1, Truck, Truck is stationary with no UAVs on board, 4817.168168, 39, 4847.168168, 39, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 4847.168168, 39, 4907.168168, 39, Launching UAV 2, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 4907.168168, 39, 4916.143929, 39, Idle for   9 seconds, Idle 
+1, Truck, Truck is stationary with no UAVs on board, 4916.143929, 39, 4946.143929, 39, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 4946.143929, 39, 5006.143929, 39, Launching UAV 3, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 5006.143929, 39, 5119.408131, 25, Travel from node 39 to node 25, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 5119.408131, 25, 5149.408131, 25, Dropping off package to Customer 25, Making Delivery 
+1, Truck, Truck travels with no UAVs on board, 5149.408131, 25, 5172.877788, 2, Travel from node 25 to node 2, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 5172.877788, 2, 5202.877788, 2, Dropping off package to Customer 2, Making Delivery 
+1, Truck, Truck is stationary with no UAVs on board, 5202.877788, 2, 5204.519147, 2, Idle for   2 seconds, Idle 
+1, Truck, Truck is stationary with no UAVs on board, 5204.519147, 2, 5234.519147, 2, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 5234.519147, 2, 5294.519147, 2, Launching UAV 3, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 5294.519147, 2, 5324.519147, 2, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 5324.519147, 2, 5384.519147, 2, Launching UAV 2, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 5384.519147, 2, 5649.511991, 45, Travel from node 2 to node 45, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 5649.511991, 45, 5679.511991, 45, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 5679.511991, 45, 5709.511991, 45, Dropping off package to Customer 45, Making Delivery 
+1, Truck, Truck is stationary with no UAVs on board, 5709.511991, 45, 5739.511991, 45, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 5739.511991, 45, 5799.511991, 45, Launching UAV 3, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 5799.511991, 45, 5859.511991, 45, Launching UAV 2, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 5859.511991, 45, 6363.224476, 14, Travel from node 45 to node 14, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 6363.224476, 14, 6393.224476, 14, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 6393.224476, 14, 6423.224476, 14, Dropping off package to Customer 14, Making Delivery 
+1, Truck, Truck travels with UAV(s) on board, 6423.224476, 14, 6506.420816, 10, Travel from node 14 to node 10, Traveling 
+1, Truck, Truck is stationary with UAV(s) on board, 6506.420816, 10, 6536.420816, 10, Dropping off package to Customer 10, Making Delivery 
+1, Truck, Truck is stationary with UAV(s) on board, 6536.420816, 10, 6566.420816, 10, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with UAV(s) on board, 6566.420816, 10, 6626.420816, 10, Launching UAV 3, UAV Launch 
+1, Truck, Truck is stationary with UAV(s) on board, 6626.420816, 10, 6686.420816, 10, Launching UAV 2, UAV Launch 
+1, Truck, Truck travels with no UAVs on board, 6686.420816, 10, 7045.886183, 26, Travel from node 10 to node 26, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 7045.886183, 26, 7075.886183, 26, Dropping off package to Customer 26, Making Delivery 
+1, Truck, Truck is stationary with no UAVs on board, 7075.886183, 26, 7105.886183, 26, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 7105.886183, 26, 7135.886183, 26, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck travels with UAV(s) on board, 7135.886183, 26, 7240.514748, 30, Travel from node 26 to node 30, Traveling 
+1, Truck, Truck is stationary with UAV(s) on board, 7240.514748, 30, 7270.514748, 30, Dropping off package to Customer 30, Making Delivery 
+1, Truck, Truck travels with UAV(s) on board, 7270.514748, 30, 7402.325722, 48, Travel from node 30 to node 48, Traveling 
+1, Truck, Truck is stationary with UAV(s) on board, 7402.325722, 48, 7462.325722, 48, Launching UAV 3, UAV Launch 
+1, Truck, Truck is stationary with UAV(s) on board, 7462.325722, 48, 7522.325722, 48, Launching UAV 2, UAV Launch 
+1, Truck, Truck is stationary with UAV(s) on board, 7522.325722, 48, 7552.325722, 48, Dropping off package to Customer 48, Making Delivery 
+1, Truck, Truck travels with no UAVs on board, 7552.325722, 48, 7957.573990, 7, Travel from node 48 to node 7, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 7957.573990, 7, 7987.573990, 7, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 7987.573990, 7, 8017.573990, 7, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 8017.573990, 7, 8077.573990, 7, Launching UAV 2, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 8077.573990, 7, 8137.573990, 7, Launching UAV 3, UAV Launch 
+1, Truck, Truck is stationary with no UAVs on board, 8137.573990, 7, 8167.573990, 7, Dropping off package to Customer 7, Making Delivery 
+1, Truck, Truck travels with no UAVs on board, 8167.573990, 7, 8268.103491, 51, Travel from node 7 to node 51, Traveling 
+1, Truck, Truck is stationary with no UAVs on board, 8268.103491, 51, 8333.178144, 51, Idle for  65 seconds, Idle 
+1, Truck, Truck is stationary with no UAVs on board, 8333.178144, 51, 8363.178144, 51, Retrieving UAV 2, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 8363.178144, 51, 8381.175333, 51, Idle for  18 seconds, Idle 
+1, Truck, Truck is stationary with no UAVs on board, 8381.175333, 51, 8411.175333, 51, Retrieving UAV 3, UAV Recovery 
+1, Truck, Truck is stationary with no UAVs on board, 8411.175333, 51, -1.000000, 51, At the Depot.  Total Time = 2:20:11, Vehicle Tasks Complete 
+2, UAV, UAV is stationary with a parcel, -0.000000, 0, 60.000000, 0, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 60.000000, 0, 63.695623, 0, Takeoff from Depot, Traveling 
+2, UAV, UAV travels with parcel, 63.695623, 0, 178.888585, 44, Fly to UAV customer 44, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 178.888585, 44, 185.279832, 44, Land at UAV customer 44, Traveling 
+2, UAV, UAV is stationary with a parcel, 185.279832, 44, 245.279832, 44, Serving UAV customer 44, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 245.279832, 44, 248.975455, 44, Takeoff from UAV customer 44, Traveling 
+2, UAV, UAV travels empty, 248.975455, 44, 430.037531, 20, Fly to truck at customer 20, Traveling 
+2, UAV, UAV is stationary without a parcel, 430.037531, 20, 450.761614, 20, Idle above rendezvous location (customer 20), Idle 
+2, UAV, UAV taking off or landing with no parcels, 450.761614, 20, 457.152861, 20, Land at truck rendezvous location (customer 20), Traveling 
+2, UAV, UAV is stationary without a parcel, 457.152861, 20, 487.152861, 20, Recovered by truck at customer 20, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 487.152861, 20, 547.152861, 20, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 547.152861, 20, 550.848484, 20, Takeoff from truck at Customer 20, Traveling 
+2, UAV, UAV travels with parcel, 550.848484, 20, 618.737305, 8, Fly to UAV customer 8, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 618.737305, 8, 625.128551, 8, Land at UAV customer 8, Traveling 
+2, UAV, UAV is stationary with a parcel, 625.128551, 8, 685.128551, 8, Serving UAV customer 8, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 685.128551, 8, 688.824175, 8, Takeoff from UAV customer 8, Traveling 
+2, UAV, UAV travels empty, 688.824175, 8, 796.227736, 33, Fly to truck at customer 33, Traveling 
+2, UAV, UAV is stationary without a parcel, 796.227736, 33, 841.818950, 33, Idle above rendezvous location (customer 33), Idle 
+2, UAV, UAV taking off or landing with no parcels, 841.818950, 33, 848.210197, 33, Land at truck rendezvous location (customer 33), Traveling 
+2, UAV, UAV is stationary without a parcel, 848.210197, 33, 878.210197, 33, Recovered by truck at customer 33, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 878.210197, 33, 938.210197, 33, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 938.210197, 33, 941.905820, 33, Takeoff from truck at Customer 33, Traveling 
+2, UAV, UAV travels with parcel, 941.905820, 33, 1025.377888, 43, Fly to UAV customer 43, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 1025.377888, 43, 1031.769134, 43, Land at UAV customer 43, Traveling 
+2, UAV, UAV is stationary with a parcel, 1031.769134, 43, 1091.769134, 43, Serving UAV customer 43, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 1091.769134, 43, 1095.464758, 43, Takeoff from UAV customer 43, Traveling 
+2, UAV, UAV travels empty, 1095.464758, 43, 1208.010164, 17, Fly to truck at customer 17, Traveling 
+2, UAV, UAV is stationary without a parcel, 1208.010164, 17, 1283.366487, 17, Idle above rendezvous location (customer 17), Idle 
+2, UAV, UAV taking off or landing with no parcels, 1283.366487, 17, 1289.757734, 17, Land at truck rendezvous location (customer 17), Traveling 
+2, UAV, UAV is stationary without a parcel, 1289.757734, 17, 1319.757734, 17, Recovered by truck at customer 17, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 1319.757734, 17, 1379.757734, 17, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 1379.757734, 17, 1383.453357, 17, Takeoff from truck at Customer 17, Traveling 
+2, UAV, UAV travels with parcel, 1383.453357, 17, 1579.423459, 11, Fly to UAV customer 11, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 1579.423459, 11, 1585.814705, 11, Land at UAV customer 11, Traveling 
+2, UAV, UAV is stationary with a parcel, 1585.814705, 11, 1645.814705, 11, Serving UAV customer 11, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 1645.814705, 11, 1649.510329, 11, Takeoff from UAV customer 11, Traveling 
+2, UAV, UAV travels empty, 1649.510329, 11, 1694.738860, 32, Fly to truck at customer 32, Traveling 
+2, UAV, UAV is stationary without a parcel, 1694.738860, 32, 2039.933159, 32, Idle above rendezvous location (customer 32), Idle 
+2, UAV, UAV taking off or landing with no parcels, 2039.933159, 32, 2046.324406, 32, Land at truck rendezvous location (customer 32), Traveling 
+2, UAV, UAV is stationary without a parcel, 2046.324406, 32, 2076.324406, 32, Recovered by truck at customer 32, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 2076.324406, 32, 2136.324406, 32, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 2136.324406, 32, 2140.020029, 32, Takeoff from truck at Customer 32, Traveling 
+2, UAV, UAV travels with parcel, 2140.020029, 32, 2294.956348, 4, Fly to UAV customer 4, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 2294.956348, 4, 2301.347595, 4, Land at UAV customer 4, Traveling 
+2, UAV, UAV is stationary with a parcel, 2301.347595, 4, 2361.347595, 4, Serving UAV customer 4, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 2361.347595, 4, 2365.043218, 4, Takeoff from UAV customer 4, Traveling 
+2, UAV, UAV travels empty, 2365.043218, 4, 2398.690276, 37, Fly to truck at customer 37, Traveling 
+2, UAV, UAV is stationary without a parcel, 2398.690276, 37, 2993.434620, 37, Idle above rendezvous location (customer 37), Idle 
+2, UAV, UAV taking off or landing with no parcels, 2993.434620, 37, 2999.825867, 37, Land at truck rendezvous location (customer 37), Traveling 
+2, UAV, UAV is stationary without a parcel, 2999.825867, 37, 3029.825867, 37, Recovered by truck at customer 37, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 3029.825867, 37, 3089.825867, 37, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 3089.825867, 37, 3093.521490, 37, Takeoff from truck at Customer 37, Traveling 
+2, UAV, UAV travels with parcel, 3093.521490, 37, 3217.484232, 18, Fly to UAV customer 18, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 3217.484232, 18, 3223.875478, 18, Land at UAV customer 18, Traveling 
+2, UAV, UAV is stationary with a parcel, 3223.875478, 18, 3283.875478, 18, Serving UAV customer 18, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 3283.875478, 18, 3287.571102, 18, Takeoff from UAV customer 18, Traveling 
+2, UAV, UAV travels empty, 3287.571102, 18, 3393.097101, 23, Fly to truck at customer 23, Traveling 
+2, UAV, UAV is stationary without a parcel, 3393.097101, 23, 3395.703966, 23, Idle above rendezvous location (customer 23), Idle 
+2, UAV, UAV taking off or landing with no parcels, 3395.703966, 23, 3402.095213, 23, Land at truck rendezvous location (customer 23), Traveling 
+2, UAV, UAV is stationary without a parcel, 3402.095213, 23, 3432.095213, 23, Recovered by truck at customer 23, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 3518.138000, 15, 3578.138000, 15, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 3578.138000, 15, 3581.833623, 15, Takeoff from truck at Customer 15, Traveling 
+2, UAV, UAV travels with parcel, 3581.833623, 15, 3647.657420, 21, Fly to UAV customer 21, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 3647.657420, 21, 3654.048667, 21, Land at UAV customer 21, Traveling 
+2, UAV, UAV is stationary with a parcel, 3654.048667, 21, 3714.048667, 21, Serving UAV customer 21, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 3714.048667, 21, 3717.744290, 21, Takeoff from UAV customer 21, Traveling 
+2, UAV, UAV travels empty, 3717.744290, 21, 3852.289225, 49, Fly to truck at customer 49, Traveling 
+2, UAV, UAV is stationary without a parcel, 3852.289225, 49, 4066.917093, 49, Idle above rendezvous location (customer 49), Idle 
+2, UAV, UAV taking off or landing with no parcels, 4066.917093, 49, 4073.308340, 49, Land at truck rendezvous location (customer 49), Traveling 
+2, UAV, UAV is stationary without a parcel, 4073.308340, 49, 4103.308340, 49, Recovered by truck at customer 49, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 4103.308340, 49, 4163.308340, 49, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 4163.308340, 49, 4167.003963, 49, Takeoff from truck at Customer 49, Traveling 
+2, UAV, UAV travels with parcel, 4167.003963, 49, 4253.540531, 13, Fly to UAV customer 13, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 4253.540531, 13, 4259.931777, 13, Land at UAV customer 13, Traveling 
+2, UAV, UAV is stationary with a parcel, 4259.931777, 13, 4319.931777, 13, Serving UAV customer 13, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 4319.931777, 13, 4323.627401, 13, Takeoff from UAV customer 13, Traveling 
+2, UAV, UAV travels empty, 4323.627401, 13, 4412.826160, 38, Fly to truck at customer 38, Traveling 
+2, UAV, UAV is stationary without a parcel, 4412.826160, 38, 4441.084500, 38, Idle above rendezvous location (customer 38), Idle 
+2, UAV, UAV taking off or landing with no parcels, 4441.084500, 38, 4447.475747, 38, Land at truck rendezvous location (customer 38), Traveling 
+2, UAV, UAV is stationary without a parcel, 4447.475747, 38, 4477.475747, 38, Recovered by truck at customer 38, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 4477.475747, 38, 4537.475747, 38, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 4537.475747, 38, 4541.171370, 38, Takeoff from truck at Customer 38, Traveling 
+2, UAV, UAV travels with parcel, 4541.171370, 38, 4627.013616, 50, Fly to UAV customer 50, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 4627.013616, 50, 4633.404862, 50, Land at UAV customer 50, Traveling 
+2, UAV, UAV is stationary with a parcel, 4633.404862, 50, 4693.404862, 50, Serving UAV customer 50, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 4693.404862, 50, 4697.100486, 50, Takeoff from UAV customer 50, Traveling 
+2, UAV, UAV travels empty, 4697.100486, 50, 4797.864855, 39, Fly to truck at customer 39, Traveling 
+2, UAV, UAV is stationary without a parcel, 4797.864855, 39, 4810.776921, 39, Idle above rendezvous location (customer 39), Idle 
+2, UAV, UAV taking off or landing with no parcels, 4810.776921, 39, 4817.168168, 39, Land at truck rendezvous location (customer 39), Traveling 
+2, UAV, UAV is stationary without a parcel, 4817.168168, 39, 4847.168168, 39, Recovered by truck at customer 39, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 4847.168168, 39, 4907.168168, 39, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 4907.168168, 39, 4910.863791, 39, Takeoff from truck at Customer 39, Traveling 
+2, UAV, UAV travels with parcel, 4910.863791, 39, 5071.841309, 41, Fly to UAV customer 41, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 5071.841309, 41, 5078.232555, 41, Land at UAV customer 41, Traveling 
+2, UAV, UAV is stationary with a parcel, 5078.232555, 41, 5138.232555, 41, Serving UAV customer 41, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 5138.232555, 41, 5141.928178, 41, Takeoff from UAV customer 41, Traveling 
+2, UAV, UAV travels empty, 5141.928178, 41, 5288.127900, 2, Fly to truck at customer 2, Traveling 
+2, UAV, UAV taking off or landing with no parcels, 5288.127900, 2, 5294.519147, 2, Land at truck rendezvous location (customer 2), Traveling 
+2, UAV, UAV is stationary without a parcel, 5294.519147, 2, 5324.519147, 2, Recovered by truck at customer 2, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 5324.519147, 2, 5384.519147, 2, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 5384.519147, 2, 5388.214770, 2, Takeoff from truck at Customer 2, Traveling 
+2, UAV, UAV travels with parcel, 5388.214770, 2, 5526.068287, 19, Fly to UAV customer 19, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 5526.068287, 19, 5532.459533, 19, Land at UAV customer 19, Traveling 
+2, UAV, UAV is stationary with a parcel, 5532.459533, 19, 5592.459533, 19, Serving UAV customer 19, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 5592.459533, 19, 5596.155157, 19, Takeoff from UAV customer 19, Traveling 
+2, UAV, UAV travels empty, 5596.155157, 19, 5696.870265, 45, Fly to truck at customer 45, Traveling 
+2, UAV, UAV is stationary without a parcel, 5696.870265, 45, 5703.120744, 45, Idle above rendezvous location (customer 45), Idle 
+2, UAV, UAV taking off or landing with no parcels, 5703.120744, 45, 5709.511991, 45, Land at truck rendezvous location (customer 45), Traveling 
+2, UAV, UAV is stationary without a parcel, 5709.511991, 45, 5739.511991, 45, Recovered by truck at customer 45, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 5799.511991, 45, 5859.511991, 45, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 5859.511991, 45, 5863.207614, 45, Takeoff from truck at Customer 45, Traveling 
+2, UAV, UAV travels with parcel, 5863.207614, 45, 5920.213243, 6, Fly to UAV customer 6, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 5920.213243, 6, 5926.604489, 6, Land at UAV customer 6, Traveling 
+2, UAV, UAV is stationary with a parcel, 5926.604489, 6, 5986.604489, 6, Serving UAV customer 6, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 5986.604489, 6, 5990.300113, 6, Takeoff from UAV customer 6, Traveling 
+2, UAV, UAV travels empty, 5990.300113, 6, 6195.357366, 14, Fly to truck at customer 14, Traveling 
+2, UAV, UAV is stationary without a parcel, 6195.357366, 14, 6356.833229, 14, Idle above rendezvous location (customer 14), Idle 
+2, UAV, UAV taking off or landing with no parcels, 6356.833229, 14, 6363.224476, 14, Land at truck rendezvous location (customer 14), Traveling 
+2, UAV, UAV is stationary without a parcel, 6363.224476, 14, 6393.224476, 14, Recovered by truck at customer 14, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 6626.420816, 10, 6686.420816, 10, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 6686.420816, 10, 6690.116439, 10, Takeoff from truck at Customer 10, Traveling 
+2, UAV, UAV travels with parcel, 6690.116439, 10, 6812.338166, 1, Fly to UAV customer 1, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 6812.338166, 1, 6818.729412, 1, Land at UAV customer 1, Traveling 
+2, UAV, UAV is stationary with a parcel, 6818.729412, 1, 6878.729412, 1, Serving UAV customer 1, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 6878.729412, 1, 6882.425035, 1, Takeoff from UAV customer 1, Traveling 
+2, UAV, UAV travels empty, 6882.425035, 1, 7055.797484, 26, Fly to truck at customer 26, Traveling 
+2, UAV, UAV is stationary without a parcel, 7055.797484, 26, 7069.494936, 26, Idle above rendezvous location (customer 26), Idle 
+2, UAV, UAV taking off or landing with no parcels, 7069.494936, 26, 7075.886183, 26, Land at truck rendezvous location (customer 26), Traveling 
+2, UAV, UAV is stationary without a parcel, 7075.886183, 26, 7105.886183, 26, Recovered by truck at customer 26, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 7462.325722, 48, 7522.325722, 48, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 7522.325722, 48, 7526.021345, 48, Takeoff from truck at Customer 48, Traveling 
+2, UAV, UAV travels with parcel, 7526.021345, 48, 7602.006234, 5, Fly to UAV customer 5, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 7602.006234, 5, 7608.397481, 5, Land at UAV customer 5, Traveling 
+2, UAV, UAV is stationary with a parcel, 7608.397481, 5, 7668.397481, 5, Serving UAV customer 5, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 7668.397481, 5, 7672.093104, 5, Takeoff from UAV customer 5, Traveling 
+2, UAV, UAV travels empty, 7672.093104, 5, 7895.176063, 7, Fly to truck at customer 7, Traveling 
+2, UAV, UAV is stationary without a parcel, 7895.176063, 7, 7951.182743, 7, Idle above rendezvous location (customer 7), Idle 
+2, UAV, UAV taking off or landing with no parcels, 7951.182743, 7, 7957.573990, 7, Land at truck rendezvous location (customer 7), Traveling 
+2, UAV, UAV is stationary without a parcel, 7957.573990, 7, 7987.573990, 7, Recovered by truck at customer 7, UAV Recovery 
+2, UAV, UAV is stationary with a parcel, 8017.573990, 7, 8077.573990, 7, Prepare to launch from truck, UAV Launch 
+2, UAV, UAV taking off or landing with a parcel, 8077.573990, 7, 8081.269613, 7, Takeoff from truck at Customer 7, Traveling 
+2, UAV, UAV travels with parcel, 8081.269613, 7, 8152.312138, 16, Fly to UAV customer 16, Traveling 
+2, UAV, UAV taking off or landing with a parcel, 8152.312138, 16, 8158.703384, 16, Land at UAV customer 16, Traveling 
+2, UAV, UAV is stationary with a parcel, 8158.703384, 16, 8218.703384, 16, Serving UAV customer 16, Making Delivery 
+2, UAV, UAV taking off or landing with no parcels, 8218.703384, 16, 8222.399008, 16, Takeoff from UAV customer 16, Traveling 
+2, UAV, UAV travels empty, 8222.399008, 16, 8326.786897, 51, Fly to depot, Traveling 
+2, UAV, UAV taking off or landing with no parcels, 8326.786897, 51, 8333.178144, 51, Land at depot, Traveling 
+2, UAV, UAV is stationary without a parcel, 8333.178144, 51, 8363.178144, 51, Recovered at depot, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 60.000000, 0, 120.000000, 0, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 120.000000, 0, 123.695623, 0, Takeoff from Depot, Traveling 
+3, UAV, UAV travels with parcel, 123.695623, 0, 270.151329, 35, Fly to UAV customer 35, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 270.151329, 35, 276.542575, 35, Land at UAV customer 35, Traveling 
+3, UAV, UAV is stationary with a parcel, 276.542575, 35, 336.542575, 35, Serving UAV customer 35, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 336.542575, 35, 340.238198, 35, Takeoff from UAV customer 35, Traveling 
+3, UAV, UAV travels empty, 340.238198, 35, 471.579224, 33, Fly to truck at customer 33, Traveling 
+3, UAV, UAV is stationary without a parcel, 471.579224, 33, 721.818950, 33, Idle above rendezvous location (customer 33), Idle 
+3, UAV, UAV taking off or landing with no parcels, 721.818950, 33, 728.210197, 33, Land at truck rendezvous location (customer 33), Traveling 
+3, UAV, UAV is stationary without a parcel, 728.210197, 33, 758.210197, 33, Recovered by truck at customer 33, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 788.210197, 33, 848.210197, 33, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 848.210197, 33, 851.905820, 33, Takeoff from truck at Customer 33, Traveling 
+3, UAV, UAV travels with parcel, 851.905820, 33, 907.082920, 31, Fly to UAV customer 31, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 907.082920, 31, 913.474166, 31, Land at UAV customer 31, Traveling 
+3, UAV, UAV is stationary with a parcel, 913.474166, 31, 973.474166, 31, Serving UAV customer 31, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 973.474166, 31, 977.169790, 31, Takeoff from UAV customer 31, Traveling 
+3, UAV, UAV travels empty, 977.169790, 31, 1079.541898, 17, Fly to truck at customer 17, Traveling 
+3, UAV, UAV is stationary without a parcel, 1079.541898, 17, 1373.366487, 17, Idle above rendezvous location (customer 17), Idle 
+3, UAV, UAV taking off or landing with no parcels, 1373.366487, 17, 1379.757734, 17, Land at truck rendezvous location (customer 17), Traveling 
+3, UAV, UAV is stationary without a parcel, 1379.757734, 17, 1409.757734, 17, Recovered by truck at customer 17, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 1409.757734, 17, 1469.757734, 17, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 1469.757734, 17, 1473.453357, 17, Takeoff from truck at Customer 17, Traveling 
+3, UAV, UAV travels with parcel, 1473.453357, 17, 1555.559668, 24, Fly to UAV customer 24, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 1555.559668, 24, 1561.950914, 24, Land at UAV customer 24, Traveling 
+3, UAV, UAV is stationary with a parcel, 1561.950914, 24, 1621.950914, 24, Serving UAV customer 24, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 1621.950914, 24, 1625.646538, 24, Takeoff from UAV customer 24, Traveling 
+3, UAV, UAV travels empty, 1625.646538, 24, 1788.872262, 32, Fly to truck at customer 32, Traveling 
+3, UAV, UAV is stationary without a parcel, 1788.872262, 32, 2159.933159, 32, Idle above rendezvous location (customer 32), Idle 
+3, UAV, UAV taking off or landing with no parcels, 2159.933159, 32, 2166.324406, 32, Land at truck rendezvous location (customer 32), Traveling 
+3, UAV, UAV is stationary without a parcel, 2166.324406, 32, 2196.324406, 32, Recovered by truck at customer 32, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 2196.324406, 32, 2256.324406, 32, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 2256.324406, 32, 2260.020029, 32, Takeoff from truck at Customer 32, Traveling 
+3, UAV, UAV travels with parcel, 2260.020029, 32, 2410.584862, 12, Fly to UAV customer 12, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 2410.584862, 12, 2416.976109, 12, Land at UAV customer 12, Traveling 
+3, UAV, UAV is stationary with a parcel, 2416.976109, 12, 2476.976109, 12, Serving UAV customer 12, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 2476.976109, 12, 2480.671732, 12, Takeoff from UAV customer 12, Traveling 
+3, UAV, UAV travels empty, 2480.671732, 12, 2540.798471, 37, Fly to truck at customer 37, Traveling 
+3, UAV, UAV is stationary without a parcel, 2540.798471, 37, 2900.607488, 37, Idle above rendezvous location (customer 37), Idle 
+3, UAV, UAV taking off or landing with no parcels, 2900.607488, 37, 2906.998735, 37, Land at truck rendezvous location (customer 37), Traveling 
+3, UAV, UAV is stationary without a parcel, 2906.998735, 37, 2936.998735, 37, Recovered by truck at customer 37, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 2936.998735, 37, 2996.998735, 37, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 2996.998735, 37, 3000.694358, 37, Takeoff from truck at Customer 37, Traveling 
+3, UAV, UAV travels with parcel, 3000.694358, 37, 3167.282841, 40, Fly to UAV customer 40, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 3167.282841, 40, 3173.674088, 40, Land at UAV customer 40, Traveling 
+3, UAV, UAV is stationary with a parcel, 3173.674088, 40, 3233.674088, 40, Serving UAV customer 40, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 3233.674088, 40, 3237.369711, 40, Takeoff from UAV customer 40, Traveling 
+3, UAV, UAV travels empty, 3237.369711, 40, 3365.703966, 23, Fly to truck at customer 23, Traveling 
+3, UAV, UAV taking off or landing with no parcels, 3365.703966, 23, 3372.095213, 23, Land at truck rendezvous location (customer 23), Traveling 
+3, UAV, UAV is stationary without a parcel, 3372.095213, 23, 3402.095213, 23, Recovered by truck at customer 23, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 3608.138000, 15, 3668.138000, 15, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 3668.138000, 15, 3671.833623, 15, Takeoff from truck at Customer 15, Traveling 
+3, UAV, UAV travels with parcel, 3671.833623, 15, 3723.944620, 27, Fly to UAV customer 27, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 3723.944620, 27, 3730.335867, 27, Land at UAV customer 27, Traveling 
+3, UAV, UAV is stationary with a parcel, 3730.335867, 27, 3790.335867, 27, Serving UAV customer 27, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 3790.335867, 27, 3794.031490, 27, Takeoff from UAV customer 27, Traveling 
+3, UAV, UAV travels empty, 3794.031490, 27, 3924.851969, 49, Fly to truck at customer 49, Traveling 
+3, UAV, UAV is stationary without a parcel, 3924.851969, 49, 4156.917093, 49, Idle above rendezvous location (customer 49), Idle 
+3, UAV, UAV taking off or landing with no parcels, 4156.917093, 49, 4163.308340, 49, Land at truck rendezvous location (customer 49), Traveling 
+3, UAV, UAV is stationary without a parcel, 4163.308340, 49, 4193.308340, 49, Recovered by truck at customer 49, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 4193.308340, 49, 4253.308340, 49, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 4253.308340, 49, 4257.003963, 49, Takeoff from truck at Customer 49, Traveling 
+3, UAV, UAV travels with parcel, 4257.003963, 49, 4320.246650, 28, Fly to UAV customer 28, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 4320.246650, 28, 4326.637896, 28, Land at UAV customer 28, Traveling 
+3, UAV, UAV is stationary with a parcel, 4326.637896, 28, 4386.637896, 28, Serving UAV customer 28, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 4386.637896, 28, 4390.333520, 28, Takeoff from UAV customer 28, Traveling 
+3, UAV, UAV travels empty, 4390.333520, 28, 4426.814686, 38, Fly to truck at customer 38, Traveling 
+3, UAV, UAV is stationary without a parcel, 4426.814686, 38, 4561.084500, 38, Idle above rendezvous location (customer 38), Idle 
+3, UAV, UAV taking off or landing with no parcels, 4561.084500, 38, 4567.475747, 38, Land at truck rendezvous location (customer 38), Traveling 
+3, UAV, UAV is stationary without a parcel, 4567.475747, 38, 4597.475747, 38, Recovered by truck at customer 38, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 4597.475747, 38, 4657.475747, 38, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 4657.475747, 38, 4661.171370, 38, Takeoff from truck at Customer 38, Traveling 
+3, UAV, UAV travels with parcel, 4661.171370, 38, 4758.652836, 36, Fly to UAV customer 36, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 4758.652836, 36, 4765.044083, 36, Land at UAV customer 36, Traveling 
+3, UAV, UAV is stationary with a parcel, 4765.044083, 36, 4825.044083, 36, Serving UAV customer 36, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 4825.044083, 36, 4828.739706, 36, Takeoff from UAV customer 36, Traveling 
+3, UAV, UAV travels empty, 4828.739706, 36, 4909.752683, 39, Fly to truck at customer 39, Traveling 
+3, UAV, UAV taking off or landing with no parcels, 4909.752683, 39, 4916.143929, 39, Land at truck rendezvous location (customer 39), Traveling 
+3, UAV, UAV is stationary without a parcel, 4916.143929, 39, 4946.143929, 39, Recovered by truck at customer 39, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 4946.143929, 39, 5006.143929, 39, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 5006.143929, 39, 5009.839553, 39, Takeoff from truck at Customer 39, Traveling 
+3, UAV, UAV travels with parcel, 5009.839553, 39, 5068.640634, 34, Fly to UAV customer 34, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 5068.640634, 34, 5075.031881, 34, Land at UAV customer 34, Traveling 
+3, UAV, UAV is stationary with a parcel, 5075.031881, 34, 5135.031881, 34, Serving UAV customer 34, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 5135.031881, 34, 5138.727504, 34, Takeoff from UAV customer 34, Traveling 
+3, UAV, UAV travels empty, 5138.727504, 34, 5183.022421, 2, Fly to truck at customer 2, Traveling 
+3, UAV, UAV is stationary without a parcel, 5183.022421, 2, 5198.127900, 2, Idle above rendezvous location (customer 2), Idle 
+3, UAV, UAV taking off or landing with no parcels, 5198.127900, 2, 5204.519147, 2, Land at truck rendezvous location (customer 2), Traveling 
+3, UAV, UAV is stationary without a parcel, 5204.519147, 2, 5234.519147, 2, Recovered by truck at customer 2, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 5234.519147, 2, 5294.519147, 2, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 5294.519147, 2, 5298.214770, 2, Takeoff from truck at Customer 2, Traveling 
+3, UAV, UAV travels with parcel, 5298.214770, 2, 5423.817502, 29, Fly to UAV customer 29, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 5423.817502, 29, 5430.208748, 29, Land at UAV customer 29, Traveling 
+3, UAV, UAV is stationary with a parcel, 5430.208748, 29, 5490.208748, 29, Serving UAV customer 29, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 5490.208748, 29, 5493.904371, 29, Takeoff from UAV customer 29, Traveling 
+3, UAV, UAV travels empty, 5493.904371, 29, 5610.517151, 45, Fly to truck at customer 45, Traveling 
+3, UAV, UAV is stationary without a parcel, 5610.517151, 45, 5643.120744, 45, Idle above rendezvous location (customer 45), Idle 
+3, UAV, UAV taking off or landing with no parcels, 5643.120744, 45, 5649.511991, 45, Land at truck rendezvous location (customer 45), Traveling 
+3, UAV, UAV is stationary without a parcel, 5649.511991, 45, 5679.511991, 45, Recovered by truck at customer 45, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 5739.511991, 45, 5799.511991, 45, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 5799.511991, 45, 5803.207614, 45, Takeoff from truck at Customer 45, Traveling 
+3, UAV, UAV travels with parcel, 5803.207614, 45, 5897.632006, 46, Fly to UAV customer 46, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 5897.632006, 46, 5904.023253, 46, Land at UAV customer 46, Traveling 
+3, UAV, UAV is stationary with a parcel, 5904.023253, 46, 5964.023253, 46, Serving UAV customer 46, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 5964.023253, 46, 5967.718876, 46, Takeoff from UAV customer 46, Traveling 
+3, UAV, UAV travels empty, 5967.718876, 46, 6107.959788, 10, Fly to truck at customer 10, Traveling 
+3, UAV, UAV is stationary without a parcel, 6107.959788, 10, 6530.029569, 10, Idle above rendezvous location (customer 10), Idle 
+3, UAV, UAV taking off or landing with no parcels, 6530.029569, 10, 6536.420816, 10, Land at truck rendezvous location (customer 10), Traveling 
+3, UAV, UAV is stationary without a parcel, 6536.420816, 10, 6566.420816, 10, Recovered by truck at customer 10, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 6566.420816, 10, 6626.420816, 10, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 6626.420816, 10, 6630.116439, 10, Takeoff from truck at Customer 10, Traveling 
+3, UAV, UAV travels with parcel, 6630.116439, 10, 6746.976732, 47, Fly to UAV customer 47, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 6746.976732, 47, 6753.367978, 47, Land at UAV customer 47, Traveling 
+3, UAV, UAV is stationary with a parcel, 6753.367978, 47, 6813.367978, 47, Serving UAV customer 47, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 6813.367978, 47, 6817.063602, 47, Takeoff from UAV customer 47, Traveling 
+3, UAV, UAV travels empty, 6817.063602, 47, 6920.875502, 26, Fly to truck at customer 26, Traveling 
+3, UAV, UAV is stationary without a parcel, 6920.875502, 26, 7099.494936, 26, Idle above rendezvous location (customer 26), Idle 
+3, UAV, UAV taking off or landing with no parcels, 7099.494936, 26, 7105.886183, 26, Land at truck rendezvous location (customer 26), Traveling 
+3, UAV, UAV is stationary without a parcel, 7105.886183, 26, 7135.886183, 26, Recovered by truck at customer 26, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 7402.325722, 48, 7462.325722, 48, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 7462.325722, 48, 7466.021345, 48, Takeoff from truck at Customer 48, Traveling 
+3, UAV, UAV travels with parcel, 7466.021345, 48, 7542.271483, 9, Fly to UAV customer 9, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 7542.271483, 9, 7548.662730, 9, Land at UAV customer 9, Traveling 
+3, UAV, UAV is stationary with a parcel, 7548.662730, 9, 7608.662730, 9, Serving UAV customer 9, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 7608.662730, 9, 7612.358353, 9, Takeoff from UAV customer 9, Traveling 
+3, UAV, UAV travels empty, 7612.358353, 9, 7750.763665, 7, Fly to truck at customer 7, Traveling 
+3, UAV, UAV is stationary without a parcel, 7750.763665, 7, 7981.182743, 7, Idle above rendezvous location (customer 7), Idle 
+3, UAV, UAV taking off or landing with no parcels, 7981.182743, 7, 7987.573990, 7, Land at truck rendezvous location (customer 7), Traveling 
+3, UAV, UAV is stationary without a parcel, 7987.573990, 7, 8017.573990, 7, Recovered by truck at customer 7, UAV Recovery 
+3, UAV, UAV is stationary with a parcel, 8077.573990, 7, 8137.573990, 7, Prepare to launch from truck, UAV Launch 
+3, UAV, UAV taking off or landing with a parcel, 8137.573990, 7, 8141.269613, 7, Takeoff from truck at Customer 7, Traveling 
+3, UAV, UAV travels with parcel, 8141.269613, 7, 8205.824657, 22, Fly to UAV customer 22, Traveling 
+3, UAV, UAV taking off or landing with a parcel, 8205.824657, 22, 8212.215904, 22, Land at UAV customer 22, Traveling 
+3, UAV, UAV is stationary with a parcel, 8212.215904, 22, 8272.215904, 22, Serving UAV customer 22, Making Delivery 
+3, UAV, UAV taking off or landing with no parcels, 8272.215904, 22, 8275.911527, 22, Takeoff from UAV customer 22, Traveling 
+3, UAV, UAV travels empty, 8275.911527, 22, 8374.784086, 51, Fly to depot, Traveling 
+3, UAV, UAV taking off or landing with no parcels, 8374.784086, 51, 8381.175333, 51, Land at depot, Traveling 
+3, UAV, UAV is stationary without a parcel, 8381.175333, 51, 8411.175333, 51, Recovered at depot, UAV Recovery 
+problemName, vehicleFileID, cutoffTime, problemTypeString, numUAVs, numTrucks, requireTruckAtDepot, requireDriver, Etype, ITER 
+20170606T123441157583, 101, 5.000000, mFSTSP Heuristic, 2, -1, True, True, 1, 1 
+
+Objective Function Value: 8506.212731 
+
+Assignments: 
+vehicleID,vehicleType,activityType,startTime,startNode,endTime,endNode,Description,Status
+1,Truck,Truck is stationary with no UAVs on board,0.0,0,60.0,0,Launching UAV 2,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,60.0,0,120.0,0,Launching UAV 3,UAV Launch
+1,Truck,Truck travels with no UAVs on board,120.0,0,427.152861,20,Travel from node 0 to node 20,Traveling
+1,Truck,Truck is stationary with no UAVs on board,427.15286099180764,20,457.15286099180764,20,Dropping off package to Customer 20,Making Delivery
+1,Truck,Truck is stationary with no UAVs on board,457.15286099180787,20,487.15286099180787,20,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,487.15286099180764,20,547.1528609918076,20,Launching UAV 2,UAV Launch
+1,Truck,Truck travels with no UAVs on board,547.1528609918076,20,628.6791829918077,42,Travel from node 20 to node 42,Traveling
+1,Truck,Truck is stationary with no UAVs on board,628.6791829918076,42,658.6791829918076,42,Dropping off package to Customer 42,Making Delivery
+1,Truck,Truck travels with no UAVs on board,658.6791829918076,42,728.2101969918076,33,Travel from node 42 to node 33,Traveling
+1,Truck,Truck is stationary with no UAVs on board,728.2101969918076,33,758.2101969918076,33,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,758.2101969918108,33,818.2101969918108,33,Launching UAV 3,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,818.2101969847746,33,848.2101969847746,33,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,848.2101969918084,33,908.2101969918084,33,Launching UAV 2,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,908.2101969918075,33,938.2101969918075,33,Dropping off package to Customer 33,Making Delivery
+1,Truck,Truck travels with no UAVs on board,938.2101969918069,33,1142.324501991807,3,Travel from node 33 to node 3,Traveling
+1,Truck,Truck is stationary with no UAVs on board,1142.324501991806,3,1172.324501991806,3,Dropping off package to Customer 3,Making Delivery
+1,Truck,Truck is stationary with no UAVs on board,1172.324501991806,3,1202.324501991806,3,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck travels with UAV(s) on board,1202.324501988262,3,1319.757733988262,17,Travel from node 3 to node 17,Traveling
+1,Truck,Truck is stationary with UAV(s) on board,1319.7577339882605,17,1379.7577339882605,17,Launching UAV 2,UAV Launch
+1,Truck,Truck is stationary with UAV(s) on board,1379.75773398826,17,1409.75773398826,17,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with UAV(s) on board,1409.75773398826,17,1469.75773398826,17,Launching UAV 3,UAV Launch
+1,Truck,Truck is stationary with UAV(s) on board,1469.7577339882603,17,1499.7577339882603,17,Dropping off package to Customer 17,Making Delivery
+1,Truck,Truck travels with no UAVs on board,1499.75773398826,17,2046.32440598826,32,Travel from node 17 to node 32,Traveling
+1,Truck,Truck is stationary with no UAVs on board,2046.32440598826,32,2076.32440598826,32,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,2076.32440598826,32,2106.32440598826,32,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,2106.32440598826,32,2166.32440598826,32,Launching UAV 3,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,2166.32440598826,32,2196.32440598826,32,Dropping off package to Customer 32,Making Delivery
+1,Truck,Truck is stationary with no UAVs on board,2196.3244059882586,32,2256.3244059882586,32,Launching UAV 2,UAV Launch
+1,Truck,Truck travels with no UAVs on board,2256.3244059882554,32,2876.9987349882554,37,Travel from node 32 to node 37,Traveling
+1,Truck,Truck is stationary with no UAVs on board,2876.9987349882604,37,2906.9987349882604,37,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,2906.9987349882604,37,2966.9987349882604,37,Launching UAV 3,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,2966.9987349882604,37,2996.9987349882604,37,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,2996.998734988263,37,3026.998734988263,37,Dropping off package to Customer 37,Making Delivery
+1,Truck,Truck is stationary with no UAVs on board,3026.9987349882604,37,3086.9987349882604,37,Launching UAV 2,UAV Launch
+1,Truck,Truck travels with no UAVs on board,3086.9987349882595,37,3339.2680809882595,23,Travel from node 37 to node 23,Traveling
+1,Truck,Truck is stationary with no UAVs on board,3339.2680809882577,23,3369.2680809882577,23,Dropping off package to Customer 23,Making Delivery
+1,Truck,Truck is stationary with no UAVs on board,3369.2680809882613,23,3399.2680809882613,23,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck travels with UAV(s) on board,3399.2680809882604,23,3485.3108679882603,15,Travel from node 23 to node 15,Traveling
+1,Truck,Truck is stationary with UAV(s) on board,3485.3108679882603,15,3515.3108679882603,15,Dropping off package to Customer 15,Making Delivery
+1,Truck,Truck is stationary with UAV(s) on board,3515.31086798396,15,3545.31086798396,15,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with UAV(s) on board,3545.3108679839606,15,3605.3108679839606,15,Launching UAV 3,UAV Launch
+1,Truck,Truck is stationary with UAV(s) on board,3605.3108679839606,15,3665.3108679839606,15,Launching UAV 2,UAV Launch
+1,Truck,Truck travels with no UAVs on board,3665.3108679839597,15,4040.48120798396,49,Travel from node 15 to node 49,Traveling
+1,Truck,Truck is stationary with no UAVs on board,4040.481207983963,49,4070.481207983963,49,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,4070.481207983961,49,4100.481207983961,49,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,4100.481207983961,49,4160.481207983961,49,Launching UAV 2,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,4160.481207983959,49,4190.481207983959,49,Dropping off package to Customer 49,Making Delivery
+1,Truck,Truck is stationary with no UAVs on board,4190.481207983962,49,4250.481207983962,49,Launching UAV 3,UAV Launch
+1,Truck,Truck travels with no UAVs on board,4250.481207983961,49,4444.648614983961,38,Travel from node 49 to node 38,Traveling
+1,Truck,Truck is stationary with no UAVs on board,4444.648614983962,38,4474.648614983962,38,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,4474.648614983961,38,4534.648614983961,38,Launching UAV 2,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,4534.648614983958,38,4564.648614983958,38,Dropping off package to Customer 38,Making Delivery
+1,Truck,Truck is stationary with no UAVs on board,4564.648614983958,38,4611.736548815948,38,Idle for  47 seconds,Idle
+1,Truck,Truck is stationary with no UAVs on board,4611.736548815948,38,4641.736548815948,38,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck travels with UAV(s) on board,4641.736548815948,38,4771.428969815947,39,Travel from node 38 to node 39,Traveling
+1,Truck,Truck is stationary with UAV(s) on board,4771.428969815946,39,4801.428969815946,39,Dropping off package to Customer 39,Making Delivery
+1,Truck,Truck is stationary with UAV(s) on board,4801.428969815954,39,4831.428969815954,39,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with UAV(s) on board,4831.428969815951,39,4891.428969815951,39,Launching UAV 2,UAV Launch
+1,Truck,Truck is stationary with UAV(s) on board,4891.428969815949,39,4951.428969815949,39,Launching UAV 3,UAV Launch
+1,Truck,Truck is stationary with UAV(s) on board,4891.428969815949,39,4967.964849517149,39,Idle for  77 seconds before departing,Idle
+1,Truck,Truck travels with no UAVs on board,4967.964849517149,39,5081.229051517149,25,Travel from node 39 to node 25,Traveling
+1,Truck,Truck is stationary with no UAVs on board,5081.229051517149,25,5111.229051517149,25,Dropping off package to Customer 25,Making Delivery
+1,Truck,Truck travels with no UAVs on board,5111.229051517149,25,5134.698708517149,2,Travel from node 25 to node 2,Traveling
+1,Truck,Truck is stationary with no UAVs on board,5134.698708517145,2,5164.698708517145,2,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,5164.698708517149,2,5194.698708517149,2,Dropping off package to Customer 2,Making Delivery
+1,Truck,Truck is stationary with no UAVs on board,5194.698708517146,2,5254.698708517146,2,Launching UAV 3,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,5254.698708517146,2,5278.779949144421,2,Idle for  24 seconds,Idle
+1,Truck,Truck is stationary with no UAVs on board,5278.779949144421,2,5308.779949144421,2,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,5308.77994914442,2,5368.77994914442,2,Launching UAV 2,UAV Launch
+1,Truck,Truck travels with no UAVs on board,5368.7799491444175,2,5633.772793144418,45,Travel from node 2 to node 45,Traveling
+1,Truck,Truck is stationary with no UAVs on board,5633.772793144425,45,5663.772793144425,45,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,5663.7727931444215,45,5723.7727931444215,45,Launching UAV 3,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,5723.772793144421,45,5753.772793144421,45,Dropping off package to Customer 45,Making Delivery
+1,Truck,Truck is stationary with no UAVs on board,5753.772793144397,45,5783.772793144397,45,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,5783.772793144395,45,5843.772793144395,45,Launching UAV 2,UAV Launch
+1,Truck,Truck travels with no UAVs on board,5843.772793144393,45,6347.485278144393,14,Travel from node 45 to node 14,Traveling
+1,Truck,Truck is stationary with no UAVs on board,6347.485278144392,14,6377.485278144392,14,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,6377.485278144227,14,6407.485278144227,14,Dropping off package to Customer 14,Making Delivery
+1,Truck,Truck travels with UAV(s) on board,6407.485278144225,14,6490.6816181442255,10,Travel from node 14 to node 10,Traveling
+1,Truck,Truck is stationary with UAV(s) on board,6490.681618144221,10,6520.681618144221,10,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with UAV(s) on board,6520.681618144227,10,6580.681618144227,10,Launching UAV 2,UAV Launch
+1,Truck,Truck is stationary with UAV(s) on board,6580.681618144227,10,6610.681618144227,10,Dropping off package to Customer 10,Making Delivery
+1,Truck,Truck is stationary with UAV(s) on board,6610.681618144224,10,6670.681618144224,10,Launching UAV 3,UAV Launch
+1,Truck,Truck travels with no UAVs on board,6670.681618144215,10,7030.146985144214,26,Travel from node 10 to node 26,Traveling
+1,Truck,Truck is stationary with no UAVs on board,7030.146985144207,26,7060.146985144207,26,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,7060.146985144127,26,7090.146985144127,26,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,7090.146985144125,26,7150.146985144125,26,Launching UAV 2,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,7150.146985143871,26,7210.146985143871,26,Launching UAV 3,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,7210.146985143869,26,7240.146985143869,26,Dropping off package to Customer 26,Making Delivery
+1,Truck,Truck travels with no UAVs on board,7240.146985143876,26,7437.363121143876,48,Travel from node 26 to node 48,Traveling
+1,Truck,Truck is stationary with no UAVs on board,7437.363121143871,48,7467.363121143871,48,Dropping off package to Customer 48,Making Delivery
+1,Truck,Truck is stationary with no UAVs on board,7467.363121143864,48,7497.363121143864,48,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,7497.363121143855,48,7557.363121143855,48,Launching UAV 2,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,7557.363121143855,48,7587.363121143855,48,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,7587.363121143528,48,7647.363121143528,48,Launching UAV 3,UAV Launch
+1,Truck,Truck travels with no UAVs on board,7647.36312114352,48,8052.611389143521,7,Travel from node 48 to node 7,Traveling
+1,Truck,Truck is stationary with no UAVs on board,8052.6113891435125,7,8082.6113891435125,7,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,8082.611389143505,7,8142.611389143505,7,Launching UAV 2,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,8142.611388292804,7,8172.611388292804,7,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,8172.611388292804,7,8232.611388292804,7,Launching UAV 3,UAV Launch
+1,Truck,Truck is stationary with no UAVs on board,8232.611388292804,7,8262.611388292804,7,Dropping off package to Customer 7,Making Delivery
+1,Truck,Truck travels with no UAVs on board,8262.611388292804,7,8363.140889292805,51,Travel from node 7 to node 51,Traveling
+1,Truck,Truck is stationary with no UAVs on board,8363.140889292805,51,8446.212731136022,51,Idle for  83 seconds,Idle
+1,Truck,Truck is stationary with no UAVs on board,8446.212731136022,51,8476.212731136022,51,Retrieving UAV 2,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,8476.21273113602,51,8506.21273113602,51,Retrieving UAV 3,UAV Recovery
+1,Truck,Truck is stationary with no UAVs on board,8506.21273113602,51,-1.0,51,At the Depot.  Total Time = 2:21:46,Vehicle Tasks Complete
+2,UAV,UAV is stationary with a parcel,0.0,0,60.0,0,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,60.0,0,63.695623274363435,0,Takeoff from Depot,Traveling
+2,UAV,UAV travels with parcel,63.695623274363435,0,178.88858518432772,44,Fly to UAV customer 44,Traveling
+2,UAV,UAV taking off or landing with a parcel,178.88858518432775,44,185.2798317330546,44,Land at UAV customer 44,Traveling
+2,UAV,UAV is stationary with a parcel,185.2798317330546,44,245.2798317330546,44,Serving UAV customer 44,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,245.2798317330546,44,248.97545500741805,44,Takeoff from UAV customer 44,Traveling
+2,UAV,UAV travels empty,248.97545500741805,44,430.0375305160821,20,Fly to truck at customer 20,Traveling
+2,UAV,UAV is stationary without a parcel,430.0375305160821,20,450.76161444308104,20,Idle above rendezvous location (customer 20),Idle
+2,UAV,UAV taking off or landing with no parcels,450.76161444308104,20,457.1528609918079,20,Land at truck rendezvous location (customer 20),Traveling
+2,UAV,UAV is stationary without a parcel,457.15286099180787,20,487.15286099180787,20,Recovered by truck at customer 20,UAV Recovery
+2,UAV,UAV is stationary with a parcel,487.15286099180764,20,547.1528609918076,20,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,547.1528609918076,20,550.8484842661711,20,Takeoff from truck at Customer 20,Traveling
+2,UAV,UAV travels with parcel,550.8484842661711,20,618.7373046727994,8,Fly to UAV customer 8,Traveling
+2,UAV,UAV taking off or landing with a parcel,618.7373046727994,8,625.1285512215262,8,Land at UAV customer 8,Traveling
+2,UAV,UAV is stationary with a parcel,625.1285512215262,8,685.1285512215262,8,Serving UAV customer 8,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,685.1285512215262,8,688.8241744958897,8,Takeoff from UAV customer 8,Traveling
+2,UAV,UAV travels empty,688.8241744958897,8,796.2277358407241,33,Fly to truck at customer 33,Traveling
+2,UAV,UAV is stationary without a parcel,796.2277358407241,33,811.8189504360478,33,Idle above rendezvous location (customer 33),Idle
+2,UAV,UAV taking off or landing with no parcels,811.8189504360478,33,818.2101969847746,33,Land at truck rendezvous location (customer 33),Traveling
+2,UAV,UAV is stationary without a parcel,818.2101969847746,33,848.2101969847746,33,Recovered by truck at customer 33,UAV Recovery
+2,UAV,UAV is stationary with a parcel,848.2101969918084,33,908.2101969918084,33,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,908.2101969918084,33,911.9058202661719,33,Takeoff from truck at Customer 33,Traveling
+2,UAV,UAV travels with parcel,911.9058202661719,33,995.3778878985254,43,Fly to UAV customer 43,Traveling
+2,UAV,UAV taking off or landing with a parcel,995.3778878985254,43,1001.7691344472522,43,Land at UAV customer 43,Traveling
+2,UAV,UAV is stationary with a parcel,1001.7691344472522,43,1061.7691344472523,43,Serving UAV customer 43,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,1061.7691344472523,43,1065.4647577216158,43,Takeoff from UAV customer 43,Traveling
+2,UAV,UAV travels empty,1065.4647577216158,43,1142.887403805761,3,Fly to truck at customer 3,Traveling
+2,UAV,UAV is stationary without a parcel,1142.887403805761,3,1165.9332554430794,3,Idle above rendezvous location (customer 3),Idle
+2,UAV,UAV taking off or landing with no parcels,1165.9332554430794,3,1172.3245019918063,3,Land at truck rendezvous location (customer 3),Traveling
+2,UAV,UAV is stationary without a parcel,1172.324501991806,3,1202.324501991806,3,Recovered by truck at customer 3,UAV Recovery
+2,UAV,UAV is stationary with a parcel,1319.7577339882605,17,1379.7577339882605,17,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,1379.7577339882605,17,1383.453357262624,17,Takeoff from truck at Customer 17,Traveling
+2,UAV,UAV travels with parcel,1383.453357262624,17,1579.423458826215,11,Fly to UAV customer 11,Traveling
+2,UAV,UAV taking off or landing with a parcel,1579.4234588262148,11,1585.8147053749417,11,Land at UAV customer 11,Traveling
+2,UAV,UAV is stationary with a parcel,1585.8147053749417,11,1645.8147053749417,11,Serving UAV customer 11,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,1645.8147053749417,11,1649.5103286493052,11,Takeoff from UAV customer 11,Traveling
+2,UAV,UAV travels empty,1649.5103286493052,11,1694.7388598450975,32,Fly to truck at customer 32,Traveling
+2,UAV,UAV is stationary without a parcel,1694.7388598450975,32,2039.933159439533,32,Idle above rendezvous location (customer 32),Idle
+2,UAV,UAV taking off or landing with no parcels,2039.933159439533,32,2046.32440598826,32,Land at truck rendezvous location (customer 32),Traveling
+2,UAV,UAV is stationary without a parcel,2046.32440598826,32,2076.32440598826,32,Recovered by truck at customer 32,UAV Recovery
+2,UAV,UAV is stationary with a parcel,2196.3244059882586,32,2256.3244059882586,32,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,2256.3244059882586,32,2260.020029262622,32,Takeoff from truck at Customer 32,Traveling
+2,UAV,UAV travels with parcel,2260.020029262622,32,2414.956348254718,4,Fly to UAV customer 4,Traveling
+2,UAV,UAV taking off or landing with a parcel,2414.956348254718,4,2421.3475948034447,4,Land at UAV customer 4,Traveling
+2,UAV,UAV is stationary with a parcel,2421.3475948034447,4,2481.3475948034447,4,Serving UAV customer 4,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,2481.3475948034447,4,2485.043218077808,4,Takeoff from UAV customer 4,Traveling
+2,UAV,UAV travels empty,2485.043218077808,4,2518.690275823361,37,Fly to truck at customer 37,Traveling
+2,UAV,UAV is stationary without a parcel,2518.690275823361,37,2960.6074884395334,37,Idle above rendezvous location (customer 37),Idle
+2,UAV,UAV taking off or landing with no parcels,2960.6074884395334,37,2966.9987349882604,37,Land at truck rendezvous location (customer 37),Traveling
+2,UAV,UAV is stationary without a parcel,2966.9987349882604,37,2996.9987349882604,37,Recovered by truck at customer 37,UAV Recovery
+2,UAV,UAV is stationary with a parcel,3026.9987349882604,37,3086.9987349882604,37,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,3086.9987349882604,37,3090.6943582626236,37,Takeoff from truck at Customer 37,Traveling
+2,UAV,UAV travels with parcel,3090.6943582626236,37,3214.6571002439696,18,Fly to UAV customer 18,Traveling
+2,UAV,UAV taking off or landing with a parcel,3214.65710024397,18,3221.048346792697,18,Land at UAV customer 18,Traveling
+2,UAV,UAV is stationary with a parcel,3221.048346792697,18,3281.048346792697,18,Serving UAV customer 18,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,3281.048346792697,18,3284.74397006706,18,Takeoff from UAV customer 18,Traveling
+2,UAV,UAV travels empty,3284.74397006706,18,3421.4118446697316,15,Fly to truck at customer 15,Traveling
+2,UAV,UAV is stationary without a parcel,3421.4118446697316,15,3508.9196214352332,15,Idle above rendezvous location (customer 15),Idle
+2,UAV,UAV taking off or landing with no parcels,3508.9196214352332,15,3515.31086798396,15,Land at truck rendezvous location (customer 15),Traveling
+2,UAV,UAV is stationary without a parcel,3515.31086798396,15,3545.31086798396,15,Recovered by truck at customer 15,UAV Recovery
+2,UAV,UAV is stationary with a parcel,3605.3108679839606,15,3665.3108679839606,15,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,3665.3108679839606,15,3669.006491258324,15,Takeoff from truck at Customer 15,Traveling
+2,UAV,UAV travels with parcel,3669.006491258324,15,3734.830288786726,21,Fly to UAV customer 21,Traveling
+2,UAV,UAV taking off or landing with a parcel,3734.8302887867267,21,3741.2215353354536,21,Land at UAV customer 21,Traveling
+2,UAV,UAV is stationary with a parcel,3741.2215353354536,21,3801.2215353354536,21,Serving UAV customer 21,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,3801.2215353354536,21,3804.917158609817,21,Takeoff from UAV customer 21,Traveling
+2,UAV,UAV travels empty,3804.917158609817,21,3939.4620930372985,49,Fly to truck at customer 49,Traveling
+2,UAV,UAV is stationary without a parcel,3939.4620930372985,49,4034.0899614352356,49,Idle above rendezvous location (customer 49),Idle
+2,UAV,UAV taking off or landing with no parcels,4034.0899614352356,49,4040.4812079839626,49,Land at truck rendezvous location (customer 49),Traveling
+2,UAV,UAV is stationary without a parcel,4040.481207983963,49,4070.481207983963,49,Recovered by truck at customer 49,UAV Recovery
+2,UAV,UAV is stationary with a parcel,4100.481207983961,49,4160.481207983961,49,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,4160.481207983961,49,4164.1768312583245,49,Takeoff from truck at Customer 49,Traveling
+2,UAV,UAV travels with parcel,4164.1768312583245,49,4250.713399248869,13,Fly to UAV customer 13,Traveling
+2,UAV,UAV taking off or landing with a parcel,4250.71339924887,13,4257.104645797596,13,Land at UAV customer 13,Traveling
+2,UAV,UAV is stationary with a parcel,4257.104645797596,13,4317.104645797596,13,Serving UAV customer 13,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,4317.104645797596,13,4320.8002690719595,13,Takeoff from UAV customer 13,Traveling
+2,UAV,UAV travels empty,4320.8002690719595,13,4409.999028491311,38,Fly to truck at customer 38,Traveling
+2,UAV,UAV is stationary without a parcel,4409.999028491311,38,4438.257368435235,38,Idle above rendezvous location (customer 38),Idle
+2,UAV,UAV taking off or landing with no parcels,4438.257368435235,38,4444.648614983961,38,Land at truck rendezvous location (customer 38),Traveling
+2,UAV,UAV is stationary without a parcel,4444.648614983962,38,4474.648614983962,38,Recovered by truck at customer 38,UAV Recovery
+2,UAV,UAV is stationary with a parcel,4474.648614983961,38,4534.648614983961,38,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,4534.648614983961,38,4538.344238258324,38,Takeoff from truck at Customer 38,Traveling
+2,UAV,UAV travels with parcel,4538.344238258324,38,4624.18648410201,50,Fly to UAV customer 50,Traveling
+2,UAV,UAV taking off or landing with a parcel,4624.186484102011,50,4630.577730650737,50,Land at UAV customer 50,Traveling
+2,UAV,UAV is stationary with a parcel,4630.577730650737,50,4690.577730650737,50,Serving UAV customer 50,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,4690.577730650737,50,4694.2733539251,50,Takeoff from UAV customer 50,Traveling
+2,UAV,UAV travels empty,4694.2733539251,50,4795.03772326722,39,Fly to truck at customer 39,Traveling
+2,UAV,UAV taking off or landing with no parcels,4795.03772326722,39,4801.428969815946,39,Land at truck rendezvous location (customer 39),Traveling
+2,UAV,UAV is stationary without a parcel,4801.428969815954,39,4831.428969815954,39,Recovered by truck at customer 39,UAV Recovery
+2,UAV,UAV is stationary with a parcel,4831.428969815951,39,4891.428969815951,39,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,4891.428969815951,39,4895.124593090314,39,Takeoff from truck at Customer 39,Traveling
+2,UAV,UAV travels with parcel,4895.124593090314,39,5056.102110684337,41,Fly to UAV customer 41,Traveling
+2,UAV,UAV taking off or landing with a parcel,5056.102110684338,41,5062.493357233065,41,Land at UAV customer 41,Traveling
+2,UAV,UAV is stationary with a parcel,5062.493357233065,41,5122.493357233065,41,Serving UAV customer 41,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,5122.493357233065,41,5126.188980507428,41,Takeoff from UAV customer 41,Traveling
+2,UAV,UAV travels empty,5126.188980507428,41,5272.388702595697,2,Fly to truck at customer 2,Traveling
+2,UAV,UAV taking off or landing with no parcels,5272.388702595697,2,5278.779949144424,2,Land at truck rendezvous location (customer 2),Traveling
+2,UAV,UAV is stationary without a parcel,5278.779949144421,2,5308.779949144421,2,Recovered by truck at customer 2,UAV Recovery
+2,UAV,UAV is stationary with a parcel,5308.77994914442,2,5368.77994914442,2,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,5368.77994914442,2,5372.4755724187835,2,Takeoff from truck at Customer 2,Traveling
+2,UAV,UAV travels with parcel,5372.4755724187835,2,5510.329088999684,19,Fly to UAV customer 19,Traveling
+2,UAV,UAV taking off or landing with a parcel,5510.329088999684,19,5516.720335548411,19,Land at UAV customer 19,Traveling
+2,UAV,UAV is stationary with a parcel,5516.720335548411,19,5576.720335548411,19,Serving UAV customer 19,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,5576.720335548411,19,5580.415958822774,19,Takeoff from UAV customer 19,Traveling
+2,UAV,UAV travels empty,5580.415958822774,19,5681.13106672137,45,Fly to truck at customer 45,Traveling
+2,UAV,UAV is stationary without a parcel,5681.13106672137,45,5747.38154659567,45,Idle above rendezvous location (customer 45),Idle
+2,UAV,UAV taking off or landing with no parcels,5747.38154659567,45,5753.772793144397,45,Land at truck rendezvous location (customer 45),Traveling
+2,UAV,UAV is stationary without a parcel,5753.772793144397,45,5783.772793144397,45,Recovered by truck at customer 45,UAV Recovery
+2,UAV,UAV is stationary with a parcel,5783.772793144395,45,5843.772793144395,45,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,5843.772793144395,45,5847.468416418758,45,Takeoff from truck at Customer 45,Traveling
+2,UAV,UAV travels with parcel,5847.468416418758,45,5904.474044870837,6,Fly to UAV customer 6,Traveling
+2,UAV,UAV taking off or landing with a parcel,5904.474044870838,6,5910.8652914195645,6,Land at UAV customer 6,Traveling
+2,UAV,UAV is stationary with a parcel,5910.8652914195645,6,5970.8652914195645,6,Serving UAV customer 6,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,5970.8652914195645,6,5974.560914693928,6,Takeoff from UAV customer 6,Traveling
+2,UAV,UAV travels empty,5974.560914693928,6,6179.618167979362,14,Fly to truck at customer 14,Traveling
+2,UAV,UAV is stationary without a parcel,6179.618167979362,14,6341.094031595665,14,Idle above rendezvous location (customer 14),Idle
+2,UAV,UAV taking off or landing with no parcels,6341.094031595665,14,6347.4852781443915,14,Land at truck rendezvous location (customer 14),Traveling
+2,UAV,UAV is stationary without a parcel,6347.485278144392,14,6377.485278144392,14,Recovered by truck at customer 14,UAV Recovery
+2,UAV,UAV is stationary with a parcel,6520.681618144227,10,6580.681618144227,10,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,6580.681618144227,10,6584.3772414185905,10,Takeoff from truck at Customer 10,Traveling
+2,UAV,UAV travels with parcel,6584.3772414185905,10,6706.598967676851,1,Fly to UAV customer 1,Traveling
+2,UAV,UAV taking off or landing with a parcel,6706.598967676852,1,6712.990214225579,1,Land at UAV customer 1,Traveling
+2,UAV,UAV is stationary with a parcel,6712.990214225579,1,6772.990214225579,1,Serving UAV customer 1,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,6772.990214225579,1,6776.685837499942,1,Takeoff from UAV customer 1,Traveling
+2,UAV,UAV travels empty,6776.685837499942,1,6950.058285705808,26,Fly to truck at customer 26,Traveling
+2,UAV,UAV is stationary without a parcel,6950.058285705808,26,7053.7557385954,26,Idle above rendezvous location (customer 26),Idle
+2,UAV,UAV taking off or landing with no parcels,7053.7557385954,26,7060.146985144126,26,Land at truck rendezvous location (customer 26),Traveling
+2,UAV,UAV is stationary without a parcel,7060.146985144127,26,7090.146985144127,26,Recovered by truck at customer 26,UAV Recovery
+2,UAV,UAV is stationary with a parcel,7090.146985144125,26,7150.146985144125,26,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,7150.146985144125,26,7153.842608418488,26,Takeoff from truck at Customer 26,Traveling
+2,UAV,UAV travels with parcel,7153.842608418488,26,7185.238449345488,30,Fly to UAV customer 30,Traveling
+2,UAV,UAV taking off or landing with a parcel,7185.238449345488,30,7191.629695894215,30,Land at UAV customer 30,Traveling
+2,UAV,UAV is stationary with a parcel,7191.629695894215,30,7251.629695894215,30,Serving UAV customer 30,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,7251.629695894215,30,7255.325319168578,30,Takeoff from UAV customer 30,Traveling
+2,UAV,UAV travels empty,7255.325319168578,30,7295.347566229649,48,Fly to truck at customer 48,Traveling
+2,UAV,UAV is stationary without a parcel,7295.347566229649,48,7460.971874595138,48,Idle above rendezvous location (customer 48),Idle
+2,UAV,UAV taking off or landing with no parcels,7460.971874595138,48,7467.363121143864,48,Land at truck rendezvous location (customer 48),Traveling
+2,UAV,UAV is stationary without a parcel,7467.363121143864,48,7497.363121143864,48,Recovered by truck at customer 48,UAV Recovery
+2,UAV,UAV is stationary with a parcel,7497.363121143855,48,7557.363121143855,48,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,7557.363121143855,48,7561.058744418218,48,Takeoff from truck at Customer 48,Traveling
+2,UAV,UAV travels with parcel,7561.058744418218,48,7637.3088823827875,9,Fly to UAV customer 9,Traveling
+2,UAV,UAV taking off or landing with a parcel,7637.308882382788,9,7643.700128931515,9,Land at UAV customer 9,Traveling
+2,UAV,UAV is stationary with a parcel,7643.700128931515,9,7703.700128931515,9,Serving UAV customer 9,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,7703.700128931515,9,7707.395752205878,9,Takeoff from UAV customer 9,Traveling
+2,UAV,UAV travels empty,7707.395752205878,9,7845.801064193854,7,Fly to truck at customer 7,Traveling
+2,UAV,UAV is stationary without a parcel,7845.801064193854,7,8046.220142594786,7,Idle above rendezvous location (customer 7),Idle
+2,UAV,UAV taking off or landing with no parcels,8046.220142594786,7,8052.6113891435125,7,Land at truck rendezvous location (customer 7),Traveling
+2,UAV,UAV is stationary without a parcel,8052.6113891435125,7,8082.6113891435125,7,Recovered by truck at customer 7,UAV Recovery
+2,UAV,UAV is stationary with a parcel,8082.611389143505,7,8142.611389143505,7,Prepare to launch from truck,UAV Launch
+2,UAV,UAV taking off or landing with a parcel,8142.611389143505,7,8146.3070124178685,7,Takeoff from truck at Customer 7,Traveling
+2,UAV,UAV travels with parcel,8146.3070124178685,7,8217.349536990007,16,Fly to UAV customer 16,Traveling
+2,UAV,UAV taking off or landing with a parcel,8217.349536990007,16,8223.740783538733,16,Land at UAV customer 16,Traveling
+2,UAV,UAV is stationary with a parcel,8223.740783538733,16,8283.740783538733,16,Serving UAV customer 16,Making Delivery
+2,UAV,UAV taking off or landing with no parcels,8283.740783538733,16,8287.436406813096,16,Takeoff from UAV customer 16,Traveling
+2,UAV,UAV travels empty,8287.436406813096,16,8391.824296150919,51,Fly to depot,Traveling
+2,UAV,UAV is stationary without a parcel,8391.824296150919,51,8439.821484587295,51,Idle above depot location,Idle
+2,UAV,UAV taking off or landing with no parcels,8439.821484587295,51,8446.212731136022,51,Land at depot,Traveling
+2,UAV,UAV is stationary without a parcel,8446.212731136022,51,8476.212731136022,51,Recovered at depot,UAV Recovery
+3,UAV,UAV is stationary with a parcel,60.0,0,120.0,0,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,120.0,0,123.69562327436343,0,Takeoff from Depot,Traveling
+3,UAV,UAV travels with parcel,123.69562327436343,0,270.1513285340954,35,Fly to UAV customer 35,Traveling
+3,UAV,UAV taking off or landing with a parcel,270.1513285257619,35,276.5425750744888,35,Land at UAV customer 35,Traveling
+3,UAV,UAV is stationary with a parcel,276.5425750744888,35,336.5425750744888,35,Serving UAV customer 35,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,336.5425750744888,35,340.2381983488522,35,Takeoff from UAV customer 35,Traveling
+3,UAV,UAV travels empty,340.2381983488522,35,471.5792237852469,33,Fly to truck at customer 33,Traveling
+3,UAV,UAV is stationary without a parcel,471.5792237852469,33,721.8189504430808,33,Idle above rendezvous location (customer 33),Idle
+3,UAV,UAV taking off or landing with no parcels,721.8189504430808,33,728.2101969918076,33,Land at truck rendezvous location (customer 33),Traveling
+3,UAV,UAV is stationary without a parcel,728.2101969918076,33,758.2101969918076,33,Recovered by truck at customer 33,UAV Recovery
+3,UAV,UAV is stationary with a parcel,758.2101969918108,33,818.2101969918108,33,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,818.2101969918108,33,821.9058202661743,33,Takeoff from truck at Customer 33,Traveling
+3,UAV,UAV travels with parcel,821.9058202661743,33,877.0829198985534,31,Fly to UAV customer 31,Traveling
+3,UAV,UAV taking off or landing with a parcel,877.0829198985534,31,883.4741664472803,31,Land at UAV customer 31,Traveling
+3,UAV,UAV is stationary with a parcel,883.4741664472803,31,943.4741664472803,31,Serving UAV customer 31,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,943.4741664472803,31,947.1697897216437,31,Takeoff from UAV customer 31,Traveling
+3,UAV,UAV travels empty,947.1697897216437,31,1049.5418981620742,17,Fly to truck at customer 17,Traveling
+3,UAV,UAV is stationary without a parcel,1049.5418981620742,17,1373.366487439533,17,Idle above rendezvous location (customer 17),Idle
+3,UAV,UAV taking off or landing with no parcels,1373.366487439533,17,1379.75773398826,17,Land at truck rendezvous location (customer 17),Traveling
+3,UAV,UAV is stationary without a parcel,1379.75773398826,17,1409.75773398826,17,Recovered by truck at customer 17,UAV Recovery
+3,UAV,UAV is stationary with a parcel,1409.75773398826,17,1469.75773398826,17,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,1469.75773398826,17,1473.4533572626235,17,Takeoff from truck at Customer 17,Traveling
+3,UAV,UAV travels with parcel,1473.4533572626235,17,1555.5596678535944,24,Fly to UAV customer 24,Traveling
+3,UAV,UAV taking off or landing with a parcel,1555.5596678535942,24,1561.9509144023211,24,Land at UAV customer 24,Traveling
+3,UAV,UAV is stationary with a parcel,1561.9509144023211,24,1621.9509144023211,24,Serving UAV customer 24,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,1621.9509144023211,24,1625.6465376766846,24,Takeoff from UAV customer 24,Traveling
+3,UAV,UAV travels empty,1625.6465376766846,24,1788.8722618477536,32,Fly to truck at customer 32,Traveling
+3,UAV,UAV is stationary without a parcel,1788.8722618477536,32,2069.9331594395335,32,Idle above rendezvous location (customer 32),Idle
+3,UAV,UAV taking off or landing with no parcels,2069.9331594395335,32,2076.3244059882604,32,Land at truck rendezvous location (customer 32),Traveling
+3,UAV,UAV is stationary without a parcel,2076.32440598826,32,2106.32440598826,32,Recovered by truck at customer 32,UAV Recovery
+3,UAV,UAV is stationary with a parcel,2106.32440598826,32,2166.32440598826,32,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,2166.32440598826,32,2170.020029262623,32,Takeoff from truck at Customer 32,Traveling
+3,UAV,UAV travels with parcel,2170.020029262623,32,2320.584862421759,12,Fly to UAV customer 12,Traveling
+3,UAV,UAV taking off or landing with a parcel,2320.584862421759,12,2326.976108970486,12,Land at UAV customer 12,Traveling
+3,UAV,UAV is stationary with a parcel,2326.976108970486,12,2386.976108970486,12,Serving UAV customer 12,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,2386.976108970486,12,2390.6717322448494,12,Takeoff from UAV customer 12,Traveling
+3,UAV,UAV travels empty,2390.6717322448494,12,2450.798471325692,37,Fly to truck at customer 37,Traveling
+3,UAV,UAV is stationary without a parcel,2450.798471325692,37,2870.607488439533,37,Idle above rendezvous location (customer 37),Idle
+3,UAV,UAV taking off or landing with no parcels,2870.607488439533,37,2876.99873498826,37,Land at truck rendezvous location (customer 37),Traveling
+3,UAV,UAV is stationary without a parcel,2876.9987349882604,37,2906.9987349882604,37,Recovered by truck at customer 37,UAV Recovery
+3,UAV,UAV is stationary with a parcel,2906.9987349882604,37,2966.9987349882604,37,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,2966.9987349882604,37,2970.6943582626236,37,Takeoff from truck at Customer 37,Traveling
+3,UAV,UAV travels with parcel,2970.6943582626236,37,3137.282841015843,40,Fly to UAV customer 40,Traveling
+3,UAV,UAV taking off or landing with a parcel,3137.282841015843,40,3143.67408756457,40,Land at UAV customer 40,Traveling
+3,UAV,UAV is stationary with a parcel,3143.67408756457,40,3203.67408756457,40,Serving UAV customer 40,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,3203.67408756457,40,3207.3697108389333,40,Takeoff from UAV customer 40,Traveling
+3,UAV,UAV travels empty,3207.3697108389333,40,3335.703966100159,23,Fly to truck at customer 23,Traveling
+3,UAV,UAV is stationary without a parcel,3335.703966100159,23,3362.8768344395344,23,Idle above rendezvous location (customer 23),Idle
+3,UAV,UAV taking off or landing with no parcels,3362.8768344395344,23,3369.2680809882613,23,Land at truck rendezvous location (customer 23),Traveling
+3,UAV,UAV is stationary without a parcel,3369.2680809882613,23,3399.2680809882613,23,Recovered by truck at customer 23,UAV Recovery
+3,UAV,UAV is stationary with a parcel,3545.3108679839606,15,3605.3108679839606,15,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,3605.3108679839606,15,3609.006491258324,15,Takeoff from truck at Customer 15,Traveling
+3,UAV,UAV travels with parcel,3609.006491258324,15,3661.1174887136467,27,Fly to UAV customer 27,Traveling
+3,UAV,UAV taking off or landing with a parcel,3661.1174887136467,27,3667.5087352623736,27,Land at UAV customer 27,Traveling
+3,UAV,UAV is stationary with a parcel,3667.5087352623736,27,3727.5087352623736,27,Serving UAV customer 27,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,3727.5087352623736,27,3731.204358536737,27,Takeoff from UAV customer 27,Traveling
+3,UAV,UAV travels empty,3731.204358536737,27,3862.024837606067,49,Fly to truck at customer 49,Traveling
+3,UAV,UAV is stationary without a parcel,3862.024837606067,49,4064.089961435234,49,Idle above rendezvous location (customer 49),Idle
+3,UAV,UAV taking off or landing with no parcels,4064.089961435234,49,4070.4812079839608,49,Land at truck rendezvous location (customer 49),Traveling
+3,UAV,UAV is stationary without a parcel,4070.481207983961,49,4100.481207983961,49,Recovered by truck at customer 49,UAV Recovery
+3,UAV,UAV is stationary with a parcel,4190.481207983962,49,4250.481207983962,49,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,4250.481207983962,49,4254.176831258325,49,Takeoff from truck at Customer 49,Traveling
+3,UAV,UAV travels with parcel,4254.176831258325,49,4317.419518091679,28,Fly to UAV customer 28,Traveling
+3,UAV,UAV taking off or landing with a parcel,4317.4195180916795,28,4323.810764640406,28,Land at UAV customer 28,Traveling
+3,UAV,UAV is stationary with a parcel,4323.810764640406,28,4383.810764640406,28,Serving UAV customer 28,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,4383.810764640406,28,4387.506387914769,28,Takeoff from UAV customer 28,Traveling
+3,UAV,UAV travels empty,4387.506387914769,28,4423.987553935639,38,Fly to truck at customer 38,Traveling
+3,UAV,UAV is stationary without a parcel,4423.987553935639,38,4605.34530226722,38,Idle above rendezvous location (customer 38),Idle
+3,UAV,UAV taking off or landing with no parcels,4605.34530226722,38,4611.736548815947,38,Land at truck rendezvous location (customer 38),Traveling
+3,UAV,UAV is stationary without a parcel,4611.736548815948,38,4641.736548815948,38,Recovered by truck at customer 38,UAV Recovery
+3,UAV,UAV is stationary with a parcel,4891.428969815949,39,4951.428969815949,39,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,4951.428969815949,39,4955.124593090312,39,Takeoff from truck at Customer 39,Traveling
+3,UAV,UAV travels with parcel,4955.124593090312,39,5013.925674662651,34,Fly to UAV customer 34,Traveling
+3,UAV,UAV taking off or landing with a parcel,5013.9256746626515,34,5020.316921211378,34,Land at UAV customer 34,Traveling
+3,UAV,UAV is stationary with a parcel,5020.316921211378,34,5080.316921211378,34,Serving UAV customer 34,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,5080.316921211378,34,5084.012544485741,34,Takeoff from UAV customer 34,Traveling
+3,UAV,UAV travels empty,5084.012544485741,34,5128.307461968424,2,Fly to truck at customer 2,Traveling
+3,UAV,UAV taking off or landing with no parcels,5128.307461968424,2,5134.69870851715,2,Land at truck rendezvous location (customer 2),Traveling
+3,UAV,UAV is stationary without a parcel,5134.698708517145,2,5164.698708517145,2,Recovered by truck at customer 2,UAV Recovery
+3,UAV,UAV is stationary with a parcel,5194.698708517146,2,5254.698708517146,2,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,5254.698708517146,2,5258.394331791509,2,Takeoff from truck at Customer 2,Traveling
+3,UAV,UAV travels with parcel,5258.394331791509,2,5383.997063174118,29,Fly to UAV customer 29,Traveling
+3,UAV,UAV taking off or landing with a parcel,5383.997063174118,29,5390.3883097228445,29,Land at UAV customer 29,Traveling
+3,UAV,UAV is stationary with a parcel,5390.3883097228445,29,5450.3883097228445,29,Serving UAV customer 29,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,5450.3883097228445,29,5454.083932997208,29,Takeoff from UAV customer 29,Traveling
+3,UAV,UAV travels empty,5454.083932997208,29,5570.696712783721,45,Fly to truck at customer 45,Traveling
+3,UAV,UAV is stationary without a parcel,5570.696712783721,45,5627.381546595699,45,Idle above rendezvous location (customer 45),Idle
+3,UAV,UAV taking off or landing with no parcels,5627.381546595699,45,5633.772793144425,45,Land at truck rendezvous location (customer 45),Traveling
+3,UAV,UAV is stationary without a parcel,5633.772793144425,45,5663.772793144425,45,Recovered by truck at customer 45,UAV Recovery
+3,UAV,UAV is stationary with a parcel,5663.7727931444215,45,5723.7727931444215,45,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,5723.7727931444215,45,5727.468416418785,45,Takeoff from truck at Customer 45,Traveling
+3,UAV,UAV travels with parcel,5727.468416418785,45,5821.892808379889,46,Fly to UAV customer 46,Traveling
+3,UAV,UAV taking off or landing with a parcel,5821.89280837989,46,5828.284054928617,46,Land at UAV customer 46,Traveling
+3,UAV,UAV is stationary with a parcel,5828.284054928617,46,5888.284054928617,46,Serving UAV customer 46,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,5888.284054928617,46,5891.97967820298,46,Takeoff from UAV customer 46,Traveling
+3,UAV,UAV travels empty,5891.97967820298,46,6032.220590284732,10,Fly to truck at customer 10,Traveling
+3,UAV,UAV is stationary without a parcel,6032.220590284732,10,6484.2903715954935,10,Idle above rendezvous location (customer 10),Idle
+3,UAV,UAV taking off or landing with no parcels,6484.2903715954935,10,6490.68161814422,10,Land at truck rendezvous location (customer 10),Traveling
+3,UAV,UAV is stationary without a parcel,6490.681618144221,10,6520.681618144221,10,Recovered by truck at customer 10,UAV Recovery
+3,UAV,UAV is stationary with a parcel,6610.681618144224,10,6670.681618144224,10,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,6670.681618144224,10,6674.377241418587,10,Takeoff from truck at Customer 10,Traveling
+3,UAV,UAV travels with parcel,6674.377241418587,10,6791.237533954213,47,Fly to UAV customer 47,Traveling
+3,UAV,UAV taking off or landing with a parcel,6791.237533954214,47,6797.628780502941,47,Land at UAV customer 47,Traveling
+3,UAV,UAV is stationary with a parcel,6797.628780502941,47,6857.628780502941,47,Serving UAV customer 47,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,6857.628780502941,47,6861.324403777304,47,Takeoff from UAV customer 47,Traveling
+3,UAV,UAV travels empty,6861.324403777304,47,6965.136304459927,26,Fly to truck at customer 26,Traveling
+3,UAV,UAV is stationary without a parcel,6965.136304459927,26,7023.755738595481,26,Idle above rendezvous location (customer 26),Idle
+3,UAV,UAV taking off or landing with no parcels,7023.755738595481,26,7030.146985144207,26,Land at truck rendezvous location (customer 26),Traveling
+3,UAV,UAV is stationary without a parcel,7030.146985144207,26,7060.146985144207,26,Recovered by truck at customer 26,UAV Recovery
+3,UAV,UAV is stationary with a parcel,7150.146985143871,26,7210.146985143871,26,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,7210.146985143871,26,7213.842608418234,26,Takeoff from truck at Customer 26,Traveling
+3,UAV,UAV travels with parcel,7213.842608418234,26,7256.189534946833,5,Fly to UAV customer 5,Traveling
+3,UAV,UAV taking off or landing with a parcel,7256.189534946834,5,7262.580781495561,5,Land at UAV customer 5,Traveling
+3,UAV,UAV is stationary with a parcel,7262.580781495561,5,7322.580781495561,5,Serving UAV customer 5,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,7322.580781495561,5,7326.276404769924,5,Takeoff from UAV customer 5,Traveling
+3,UAV,UAV travels empty,7326.276404769924,5,7402.261293678458,48,Fly to truck at customer 48,Traveling
+3,UAV,UAV is stationary without a parcel,7402.261293678458,48,7550.971874595128,48,Idle above rendezvous location (customer 48),Idle
+3,UAV,UAV taking off or landing with no parcels,7550.971874595128,48,7557.363121143854,48,Land at truck rendezvous location (customer 48),Traveling
+3,UAV,UAV is stationary without a parcel,7557.363121143855,48,7587.363121143855,48,Recovered by truck at customer 48,UAV Recovery
+3,UAV,UAV is stationary with a parcel,7587.363121143528,48,7647.363121143528,48,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,7647.363121143528,48,7651.058744417891,48,Takeoff from truck at Customer 48,Traveling
+3,UAV,UAV travels with parcel,7651.058744417891,48,7727.571603826403,36,Fly to UAV customer 36,Traveling
+3,UAV,UAV taking off or landing with a parcel,7727.571603826403,36,7733.962850375129,36,Land at UAV customer 36,Traveling
+3,UAV,UAV is stationary with a parcel,7733.962850375129,36,7793.962850375129,36,Serving UAV customer 36,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,7793.962850375129,36,7797.658473649492,36,Takeoff from UAV customer 36,Traveling
+3,UAV,UAV travels empty,7797.658473649492,36,7966.087822946629,7,Fly to truck at customer 7,Traveling
+3,UAV,UAV is stationary without a parcel,7966.087822946629,7,8136.220141744077,7,Idle above rendezvous location (customer 7),Idle
+3,UAV,UAV taking off or landing with no parcels,8136.220141744077,7,8142.611388292804,7,Land at truck rendezvous location (customer 7),Traveling
+3,UAV,UAV is stationary without a parcel,8142.611388292804,7,8172.611388292804,7,Recovered by truck at customer 7,UAV Recovery
+3,UAV,UAV is stationary with a parcel,8172.611388292804,7,8232.611388292804,7,Prepare to launch from truck,UAV Launch
+3,UAV,UAV taking off or landing with a parcel,8232.611388292804,7,8236.307011567167,7,Takeoff from truck at Customer 7,Traveling
+3,UAV,UAV travels with parcel,8236.307011567167,7,8300.862055289314,22,Fly to UAV customer 22,Traveling
+3,UAV,UAV taking off or landing with a parcel,8300.862055289314,22,8307.25330183804,22,Land at UAV customer 22,Traveling
+3,UAV,UAV is stationary with a parcel,8307.25330183804,22,8367.25330183804,22,Serving UAV customer 22,Making Delivery
+3,UAV,UAV taking off or landing with no parcels,8367.25330183804,22,8370.948925112403,22,Takeoff from UAV customer 22,Traveling
+3,UAV,UAV travels empty,8370.948925112403,22,8469.821484587294,51,Fly to depot,Traveling
+3,UAV,UAV taking off or landing with no parcels,8469.821484587294,51,8476.21273113602,51,Land at depot,Traveling
+3,UAV,UAV is stationary without a parcel,8476.21273113602,51,8506.21273113602,51,Recovered at depot,UAV Recovery

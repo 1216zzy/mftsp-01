@@ -1,0 +1,9 @@
+{
+  "total_tsp_instances": 100,
+  "total_tsp_solve_time_sec": 41.1647,
+  "max_tsp_solve_time_sec": 3.9596,
+  "archive_rows_checked": 1920,
+  "ip_8cust_optimal_count": 212,
+  "ip_8cust_mean_savings_pct": 17.4556,
+  "ip_8cust_min_savings_pct": 0.0
+}
