@@ -1,0 +1,17 @@
+﻿# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 编辑器
+.vscode/
+
+# 实验输出目录（不含 Problems 官方基准）
+results/
+
+# 大文件
+*.pdf
+
+# 系统
+Thumbs.db
+.DS_Store
