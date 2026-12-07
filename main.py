@@ -168,7 +168,7 @@ class missionControl():
 				indicator = 'IP'
 			elif problemType == 2:
 				indicator = 'Heuristic'
-			self.solutionSummaryFile = 'Problems/%s/tbl_solutions_%d_%d_%s.csv' % (problemName, vehicleFileID, numUAVs, indicator)
+			self.solutionSummaryFile = 'results/%s/tbl_solutions_%d_%d_%s.csv' % (problemName, vehicleFileID, numUAVs, indicator)
 			self.distmatrixFile = 'Problems/%s/tbl_truck_travel_data_PG.csv' % (problemName)
 
 		else:
@@ -245,6 +245,7 @@ class missionControl():
 
 
 		# Write in the solution file:
+		os.makedirs(os.path.dirname(self.solutionSummaryFile), exist_ok=True)
 		myFile = open(self.solutionSummaryFile, 'a')
 		myFile.write('problemName, vehicleFileID, cutoffTime, problemTypeString, numUAVs, numTrucks, requireTruckAtDepot, requireDriver, Etype, ITER \n')
 		str = '%s, %d, %f, %s, %d, %d, %s, %s, %d, %d \n\n' % (problemName, vehicleFileID, cutoffTime, problemTypeString[problemType], numUAVs, numTrucks, requireTruckAtDepot, requireDriver, Etype, ITER)

@@ -183,7 +183,7 @@ def run_heuristic_checks(archive_df) -> list[dict]:
 def run_cli_check() -> dict:
     """Verify main.py CLI end-to-end and restore modified CSV files afterwards."""
     perf_file = REPO_ROOT / "performance_summary.csv"
-    sol_file = REPO_ROOT / "Problems" / "20170608T121355407419" / "tbl_solutions_101_2_Heuristic.csv"
+    sol_file = REPO_ROOT / "results" / "20170608T121355407419" / "tbl_solutions_101_2_Heuristic.csv"
 
     perf_existed = perf_file.exists()
     perf_backup = perf_file.read_bytes() if perf_existed else None
